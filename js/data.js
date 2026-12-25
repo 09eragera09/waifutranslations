@@ -10,7 +10,10 @@ const releases = [
         },
         steam: "https://store.steampowered.com/app/2346500/Desert_Island_in_Summer/",
         dlsite: "https://www.dlsite.com/maniax/work/=/product_id/RJ398173.html",
-        developer: "EroKuma",
+        developer: {
+            en: "EroKuma",
+            ja: "エロクマ"
+        },
         publisher: "OTAKU Plan",
         cover: "desertisland",
         images: ["desert1", "desert2", "desert3", "desert4", "desert5"]
@@ -26,7 +29,10 @@ const releases = [
         },
         steam: "https://store.steampowered.com/app/2449530/Gehenna/",
         dlsite: "https://www.dlsite.com/maniax/work/=/product_id/RJ01041019.html",
-        developer: "Kemuriya",
+        developer: {
+            en: "Kemuriya",
+            ja: "煙屋"
+        },
         publisher: "OTAKU Plan",
         cover: "gehenna",
         images: ["gehenna1", "gehenna2", "gehenna3", "gehenna4", "gehenna5"]
@@ -42,7 +48,10 @@ const releases = [
         },
         steam: "https://store.steampowered.com/app/2817390/FALLEN_GF/",
         dlsite: "https://www.dlsite.com/maniax/work/=/product_id/RJ01123284.html",
-        developer: "engawamania",
+        developer: {
+            en: "engawamania",
+            ja: "えんがわまにあ"
+        },
         publisher: "OTAKU Plan",
         cover: "fallengf",
         images: ["fgf1", "fgf2", "fgf3", "fgf4", "fgf5"]
@@ -58,7 +67,10 @@ const releases = [
         },
         steam: "https://store.steampowered.com/app/3075150/The_Cuniculus_of_Paradise/",
         dlsite: "https://www.dlsite.com/maniax/work/=/product_id/RJ01124261.html",
-        developer: "Doubles Core",
+        developer: {
+            en: "Doubles Core",
+            ja: "だぶるす*こあ"
+        },
         publisher: "OTAKU Plan",
         cover: "cuniculus",
         images: ["cuni1", "cuni2", "cuni3", "cuni4", "cuni5"]
@@ -74,7 +86,10 @@ const releases = [
         },
         steam: "https://store.steampowered.com/app/3915320/I_Wish_I_Had_Never_Gone_into_the_Dungeon/",
         dlsite: "https://www.dlsite.com/aix/work/=/product_id/RJ01409227.html",
-        developer: "StudioVR",
+        developer: {
+            en: "StudioVR",
+            ja: "StudioVR"
+        },
         publisher: "HENTAI Plan, OTAKU Plan",
         cover: "dungeonNTR",
         images: ["dntr1", "dntr2", "dntr3", "dntr4", "dntr5"]
@@ -90,7 +105,10 @@ const releases = [
         },
         steam: "https://store.steampowered.com/app/3658820/Corporate_Slave_Succubus/",
         dlsite: "https://www.dlsite.com/maniax/work/=/product_id/RJ01062555.html",
-        developer: "Momodonya",
+        developer: {
+            en: "Momodonya",
+            ja: "桃丼屋"
+        },
         publisher: "HENTAI Plan, OTAKU Plan",
         cover: "shachiku",
         images: ["css1", "css2", "css3", "css4", "css5"]
@@ -106,7 +124,10 @@ const releases = [
         },
         steam: "https://store.steampowered.com/app/3586450/World_Tree_Ranch_Elven_Legacy/?curator_clanid=38391122",
         dlsite: "https://www.dlsite.com/maniax/work/=/product_id/RJ01284820.html",
-        developer: "Closed Garden",
+        developer: {
+            en: "Closed Garden",
+            ja: "Closed Garden"
+        },
         publisher: "OTAKU Plan",
         cover: "wtr",
         images: ["wtr1", "wtr2", "wtr3", "wtr4", "wtr5"]
@@ -122,7 +143,10 @@ const releases = [
         },
         steam: "https://store.steampowered.com/app/3941770/Mizuki_DemonSlaying_Housewife/",
         dlsite: "https://www.dlsite.com/maniax/work/=/product_id/RJ331538.html",
-        developer: "tarobaumu",
+        developer: {
+            en: "tarobaumu",
+            ja: "たろバウム"
+        },
         publisher: "OTAKU Plan",
         cover: "Mizuki",
         images: ["taima1", "taima2", "taima3", "taima4", "taima5"]
@@ -138,7 +162,10 @@ const releases = [
         },
         steam: "https://store.steampowered.com/app/3975500/Poem_of_the_Starherd/",
         dlsite: "https://www.dlsite.com/maniax/work/=/product_id/RJ01303940.html",
-        developer: "commamion",
+        developer: {
+            en: "commamion",
+            ja: "コンマミオン"
+        },
         publisher: "OTAKU Plan",
         cover: "Starherd",
         images: ["starherd1", "starherd2", "starherd3", "starherd4", "starherd5"]
@@ -154,7 +181,10 @@ const releases = [
         },
         steam: "https://store.steampowered.com/app/4459420/Moonlight_Cornelia/",
         dlsite: "https://www.dlsite.com/maniax/work/=/product_id/RJ287775.html",
-        developer: "HONEYSOFT",
+        developer: {
+            en: "HONEYSOFT",
+            ja: "HONEYSOFT"
+        },
         publisher: "OTAKU Plan",
         cover: "Cornelia",
         images: ["Riho1", "Riho2", "Riho3", "Riho4", "Riho5"]
@@ -215,6 +245,10 @@ const translations = {
     'form.message': 'お問い合わせ内容',
     'form.messageHint': 'リリース予定や納期など、事前にお伝えいただきたいこと',
     'form.submit': '送信する',
+    'email.title': 'メールソフトが<wbr>開いたはずです！',
+    'email.text': '……もし開いていなければ、こちらのアドレスまでご連絡ください。',
+    'email.copy': 'アドレスをコピー',
+    'email.close': '閉じる',
     'contact.label': '連絡先',
     'contact.email': 'メール',
     'contact.translator': '翻訳者',
@@ -228,7 +262,9 @@ const ui = {
         failed: 'Something went wrong. Please email admin@waifutranslations.com directly.',
         screenshot: (title, n, total) => `${title}, screenshot ${n} of ${total}`,
         showScreenshot: n => `Show screenshot ${n}`,
-        keyArt: title => `${title} key art`
+        keyArt: title => `${title} key art`,
+        copied: 'Copied!',
+        copyFailed: 'Could not copy. Please select the address above.'
     },
     ja: {
         sending: '送信中…',
@@ -236,6 +272,8 @@ const ui = {
         failed: '送信できませんでした。お手数ですが、admin@waifutranslations.com まで直接メールでご連絡ください。',
         screenshot: (title, n, total) => `${title}のスクリーンショット（${n}/${total}）`,
         showScreenshot: n => `スクリーンショット${n}を表示`,
-        keyArt: title => `${title}のキービジュアル`
+        keyArt: title => `${title}のキービジュアル`,
+        copied: 'コピーしました',
+        copyFailed: 'コピーできませんでした。上のアドレスを選択してコピーしてください。'
     }
 };

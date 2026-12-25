@@ -113,6 +113,7 @@ function renderSlideText() {
     const cover = document.getElementById('slide-cover');
     cover.alt = ui[lang].keyArt(game.title[lang]);
     document.getElementById('slide-title').textContent = game.title[lang];
+    document.getElementById('slide-developer').textContent = game.developer[lang];
     document.getElementById('slide-desc').textContent = game.description[lang];
     listButtons.forEach((b, n) => {
         b.querySelector('.game-list-title').textContent = games[n].title[lang];
@@ -142,7 +143,6 @@ function goTo(i) {
 
     document.getElementById('slide-cover').src = `assets/${game.cover}.jpg`;
     document.getElementById('slide-steam').href = game.steam;
-    document.getElementById('slide-developer').textContent = game.developer;
     document.getElementById('slide-publisher').textContent = game.publisher;
     const dlsite = document.getElementById('slide-dlsite');
     dlsite.hidden = !game.dlsite;
@@ -217,6 +217,27 @@ document.getElementById('cert-close').addEventListener('click', () => certDialog
 certDialog.addEventListener('click', e => {
     if (e.target === certDialog) {
         certDialog.close();
+    }
+});
+
+const emailDialog = document.getElementById('email-dialog');
+const emailCopyStatus = document.getElementById('email-copy-status');
+document.getElementById('email-open').addEventListener('click', () => {
+    emailCopyStatus.textContent = '';
+    emailDialog.showModal();
+});
+document.getElementById('email-close').addEventListener('click', () => emailDialog.close());
+document.getElementById('email-copy').addEventListener('click', async () => {
+    try {
+        await navigator.clipboard.writeText(document.getElementById('email-address').textContent);
+        emailCopyStatus.textContent = ui[lang].copied;
+    } catch (err) {
+        emailCopyStatus.textContent = ui[lang].copyFailed;
+    }
+});
+emailDialog.addEventListener('click', e => {
+    if (e.target === emailDialog) {
+        emailDialog.close();
     }
 });
 

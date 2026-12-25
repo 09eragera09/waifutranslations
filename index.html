@@ -61,7 +61,7 @@
                 </div>
                 <div class="pitch-buttons">
                     <a class="btn btn-primary" href="#inquiry" data-i18n="hero.quote">Request a quote</a>
-                    <a class="btn btn-secondary" href="mailto:admin@waifutranslations.com" data-i18n="hero.email">Email us</a>
+                    <a class="btn btn-secondary" id="email-open" href="mailto:admin@waifutranslations.com" data-i18n="hero.email">Email us</a>
                 </div>
             </div>
         </div>
@@ -238,6 +238,19 @@
         </div>
     </section>
 </main>
+
+<dialog class="email-dialog" id="email-dialog" aria-labelledby="email-title">
+    <div class="email-body">
+        <h2 id="email-title" data-i18n="email.title">Your email client should be open now!</h2>
+        <p data-i18n="email.text">...but if it isn't, here are the details.</p>
+        <p class="email-address" id="email-address">admin@waifutranslations.com</p>
+        <div class="email-actions">
+            <button type="button" class="btn btn-primary" id="email-copy" data-i18n="email.copy">Copy address</button>
+            <button type="button" class="btn btn-secondary" id="email-close" data-i18n="email.close">Close</button>
+        </div>
+        <p class="email-copy-status" id="email-copy-status" role="status"></p>
+    </div>
+</dialog>
 
 <dialog class="cert-dialog" id="cert-dialog" aria-label="JLPT N1 certificate" data-i18n-attr="aria-label:story.certDialog">
     <button type="button" class="cert-close" id="cert-close" data-i18n="story.certClose">Close</button>
